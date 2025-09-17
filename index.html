@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Profile Picture Generator</title>
+    </head>
+    <body>
+        <div class="generator">
+            <input
+                type="text"
+                placeholder="The Text In Image"
+                class="text"
+                maxlength="50"
+            />
+            <br />
+            <label for="text-color">Color Of The Text</label>
+            <br />
+            <input type="color" value="#ffffff" name="" id="text-color" />
+            <br />
+            <label for="bg-result">Background Of The Image</label>
+            <br />
+            <input type="color" name="" id="bg-result" />
+            <br />
+            <label for="border-result">Border Of The Image</label>
+            <br />
+            <input type="color" name="" id="border-result" value="#00EEFF"/>
+            <br />
+            <label for="border-width">Width Of The Border</label>
+            <br />
+            <input type="range" max="100" name="" id="border-width" value="5" />
+            <br />
+            <br />
+            <label for="border-radius">Radius Of The Border</label>
+            <br />
+            <input type="range" max="50" name="" id="border-radius" value="25" />
+            <br />
+            <button id="gen" style="padding: 20px; cursor: pointer">
+                Generate
+            </button>
+        </div>
+        <hr />
+        <hr />
+        <hr />
+        <hr />
+        <hr />
+        <hr />
+        <div class="result">
+            <div class="r-bg"></div>
+            <div class="r-txt"></div>
+        </div>
+    </body>
+    <script src="script.js"></script>
+</html>
